@@ -2,10 +2,8 @@ import pygame
 from PIL import Image
 import tkinter as tk
 
-with Image.open("1812.jpg") as im:
-    im.show()
-
-
+im = Image.open ("1812.jpg")
+im.show()
 pygame.mixer.init()
 
 pygame.mixer.music.load("Tchaikovsky_1812_Overture_(Full_with_Cannons).mp3")
